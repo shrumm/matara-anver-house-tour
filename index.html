@@ -7,7 +7,7 @@
       content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"
     />
     <meta name="theme-color" content="#19251e" />
-    <title>Garden House · Walkthrough</title>
+    <title>Matara Anver House Tour</title>
     <style>
       * {
         box-sizing: border-box;
@@ -102,6 +102,7 @@
         right: 26px;
         top: max(24px, env(safe-area-inset-top));
         display: flex;
+        gap: 8px;
         align-items: center;
         justify-content: space-between;
       }
@@ -141,6 +142,7 @@
       }
       .tools {
         padding: 3px;
+        flex-shrink: 0;
       }
       .tools button,
       #close,
@@ -492,10 +494,23 @@
       #plan p {
         font-size: 13px;
       }
-      @media (max-width: 375px) {
+      @media (max-width: 460px) {
         .brand {
           font-size: 16px;
-          padding: 9px;
+          letter-spacing: -0.4px;
+          min-height: 42px;
+          padding: 4px 11px;
+          text-align: center;
+          text-wrap: balance;
+        }
+        .brand svg {
+          display: none;
+        }
+      }
+      @media (max-width: 375px) {
+        .brand {
+          font-size: 15px;
+          padding-inline: 8px;
         }
         .tools button {
           width: 30px;
@@ -518,7 +533,7 @@
       <div class="veil"></div>
       <header>
         <div class="brand">
-          <svg><use href="#house" /></svg>Garden House
+          <svg><use href="#house" /></svg>Matara Anver House Tour
         </div>
         <div class="tools">
           <button id="map" title="Floor plan (M)" aria-label="Floor plan"></button>
@@ -598,7 +613,7 @@
     </dialog>
     <div id="loading">
       <svg><use href="#house" /></svg>
-      <div id="status">Garden House</div>
+      <div id="status">Matara Anver House Tour</div>
       <div id="meter"><div></div></div>
       <small>Preparing the walkthrough…</small>
     </div>
